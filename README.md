@@ -1,5 +1,13 @@
 # CleanMyVR launcher app store
 
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+![Mostly coded by Claude Code](https://img.shields.io/badge/mostly%20coded%20by-Claude%20Code-D97757)
+![Last commit](https://img.shields.io/github/last-commit/SpiritEXEWasTaken/launcher-appstore)
+
+> [!WARNING]
+> **Mostly coded by Claude Code.** This project was written mostly by an AI coding assistant and only lightly reviewed by a human. The CleanMyVR launcher downloads and installs apps from this list, so check each entry before you trust it.
+
 The list of recommended apps in the [CleanMyVR](https://github.com/SpiritEXEWasTaken/CleanMyVR)
 launcher's **Store** tab. The launcher downloads `catalog.json` from here (at most once a day), so a
 change here reaches every launcher without a new launcher release. If the download fails, the launcher
